@@ -1,7 +1,7 @@
 <a href="https://muhammadzahidullah.github.io">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="100%" alt="Muhammad Zahidullah, software engineer building Flutter and Firebase apps. The animation follows a HireNear booking from request to completion on the customer's and worker's phones.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/hero-mobile.svg">
+    <img src="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/hero.svg" width="100%" alt="Muhammad Zahidullah, software engineer building Flutter and Firebase apps. The animation follows a HireNear booking from request to completion on the customer's and worker's phones.">
   </picture>
 </a>
 
@@ -18,10 +18,10 @@ Open to remote roles, relocation and freelance Flutter projects.
 A marketplace where customers find and book local skilled workers such as electricians, plumbers and carpenters.
 
 <p>
-  <img src="assets/hirenear-home.webp" width="24%" alt="Home screen with search, service categories and popular workers">
-  <img src="assets/hirenear-category.webp" width="24%" alt="Category screen with filters and worker cards">
-  <img src="assets/hirenear-bookings.webp" width="24%" alt="Bookings screen with pending, completed and cancelled tabs">
-  <img src="assets/hirenear-worker.webp" width="24%" alt="Worker dashboard with accepted jobs">
+  <img src="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/hirenear-home.webp" width="24%" alt="Home screen with search, service categories and popular workers">
+  <img src="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/hirenear-category.webp" width="24%" alt="Category screen with filters and worker cards">
+  <img src="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/hirenear-bookings.webp" width="24%" alt="Bookings screen with pending, completed and cancelled tabs">
+  <img src="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/hirenear-worker.webp" width="24%" alt="Worker dashboard with accepted jobs">
 </p>
 
 **The engineering decision:** customers and workers need different screens for the same job, so each booking is a single Cloud Firestore document that both sides read. There are no separate copies to keep in step.
@@ -34,10 +34,10 @@ A marketplace where customers find and book local skilled workers such as electr
 
 <a href="https://muhammadzahidullah.github.io/projects/suffah-education/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/suffah-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="assets/suffah-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/suffah-dark.svg">
-    <img src="assets/suffah-light.svg" width="100%" alt="Suffah Education, a madrasa management app in English, Urdu and Arabic. A teacher can open only the classes assigned to them.">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/suffah-dark-mobile.svg">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/suffah-light-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/suffah-dark.svg">
+    <img src="https://raw.githubusercontent.com/MuhammadZahidullah/MuhammadZahidullah/main/assets/suffah-light.svg" width="100%" alt="Suffah Education, a madrasa management app in English, Urdu and Arabic. A teacher can open only the classes assigned to them.">
   </picture>
 </a>
 
